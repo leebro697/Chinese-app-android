@@ -1,0 +1,6 @@
+{
+  "appId": "com.zhquiz.app",
+  "appName": "중국어 퀴즈",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
